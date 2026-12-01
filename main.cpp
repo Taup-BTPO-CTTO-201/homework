@@ -1,14 +1,17 @@
 #include <iostream>
 
+using namespace std;
+
 int main() {
     long long n;
-    std::cout << "Введите натуральное число n: ";
-    std::cin >> n;
+    cout << "Введите натуральное число n: ";
+    cin >> n;
 
-    std::cout << "Подходящие числа q: ";
+    cout << "Подходящие числа q: ";
     for (long long q = 2; q * q <= n; ++q) {
-        if (n % (q * q) == 0 && n % (q * q * q) != 0) {
-            std::cout << q << " ";
+        long long q2 = q * q;
+        if (n % q2 == 0 && (n / q2) % q != 0) {
+            cout << q << " ";
         }
     }
     return 0;
