@@ -13,24 +13,24 @@ n = int(input("Введите натуральное число n: "))
 result = []
 q = 2
 while q * q <= n:
-    if n % (q ** 2) == 0 and n % (q ** 3) != 0:
-        result.append(q)
-    q += 1
+if n % (q ** 2) == 0 and n % (q ** 3) != 0:
+result.append(q)
+q += 1
 print("Подходящие числа q:", result)
 
 Пример реализации на C++:
 #include <iostream>
 int main() {
-    long long n;
-    std::cout << "Введите натуральное число n: ";
-    std::cin >> n;
-    std::cout << "Подходящие числа q: ";
-    for (long long q = 2; q * q <= n; ++q) {
-        if (n % (q * q) == 0 && n % (q * q * q) != 0) {
-            std::cout << q << " ";
-        }
-    }
-    return 0;
+long long n;
+std::cout << "Введите натуральное число n: ";
+std::cin >> n;
+std::cout << "Подходящие числа q: ";
+for (long long q = 2; q * q <= n; ++q) {
+if (n % (q * q) == 0 && n % (q * q * q) != 0) {
+std::cout << q << " ";
+}
+}
+return 0;
 }
 
 Пример работы:
